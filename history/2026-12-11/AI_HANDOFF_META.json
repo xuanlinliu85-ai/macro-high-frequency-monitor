@@ -1,0 +1,59 @@
+{
+  "contract": "AI_HANDOFF_META",
+  "version": "2.0.0",
+  "generatedAt": "2026-12-11T13:26:20.086Z",
+  "tradingDataAsOf": "2026-12-11",
+  "runDate": "2026-12-11",
+  "dateQuality": {
+    "coverage": 0.933333,
+    "minimumCoverage": 0.8,
+    "refreshedDailyCount": 30,
+    "byDate": {
+      "2026-12-11": 28,
+      "2026-12-10": 1,
+      "2026-12-07": 1
+    }
+  },
+  "sourceCommit": "f3875670b864fe38a7eeccfdd362ddfa7169df09",
+  "sourceDirty": false,
+  "snapshotSha256": "bbb4531da9cf8bae6520f85cbab02c391e50978d4676e194360ac1ecefca09b1",
+  "handoffSha256": "0d07f378a586c51980d172135ed7b394657b8447ea70899efcdb8ed3c9c0fdfd",
+  "reportSha256": "c99f8ea9c858221b43abf811d60e24eab0deef7d5a90d72567b9825a06d1773c",
+  "workbenchSha256": "db95f467e8aeead4859210e1c62bb98d8c03bd50909c39834e084ce5a09a3565",
+  "validationStatus": "PASS",
+  "validation": {
+    "handoff": {
+      "status": "PASS",
+      "passed": 21,
+      "total": 21,
+      "generatedAt": "2026-12-11T13:26:18.430Z"
+    },
+    "verify": {
+      "status": "PASS",
+      "passed": 26,
+      "total": 26,
+      "generatedAt": "2026-12-11T13:26:18.496Z"
+    }
+  },
+  "remoteBranch": "ai-runtime",
+  "remotePublishCommit": "decd728dd28e8ac746c0d94af21e02e73d00a072",
+  "historyPath": "history/2026-12-11",
+  "files": [
+    {
+      "name": "ai-handoff-latest.json",
+      "sha256": "0d07f378a586c51980d172135ed7b394657b8447ea70899efcdb8ed3c9c0fdfd"
+    },
+    {
+      "name": "macro-daily-report.md",
+      "sha256": "c99f8ea9c858221b43abf811d60e24eab0deef7d5a90d72567b9825a06d1773c"
+    },
+    {
+      "name": "macro-snapshot.json",
+      "sha256": "bbb4531da9cf8bae6520f85cbab02c391e50978d4676e194360ac1ecefca09b1"
+    },
+    {
+      "name": "macro-workbench.html",
+      "sha256": "db95f467e8aeead4859210e1c62bb98d8c03bd50909c39834e084ce5a09a3565"
+    }
+  ]
+}
