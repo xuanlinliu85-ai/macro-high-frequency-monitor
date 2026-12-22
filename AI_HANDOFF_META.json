@@ -1,58 +1,58 @@
 {
   "contract": "AI_HANDOFF_META",
   "version": "2.0.0",
-  "generatedAt": "2026-12-21T10:09:22.297Z",
-  "tradingDataAsOf": "2026-12-21",
-  "runDate": "2026-12-21",
+  "generatedAt": "2026-12-22T09:46:55.869Z",
+  "tradingDataAsOf": "2026-12-22",
+  "runDate": "2026-12-22",
   "dateQuality": {
     "coverage": 0.933333,
     "minimumCoverage": 0.8,
     "refreshedDailyCount": 30,
     "byDate": {
-      "2026-12-21": 28,
-      "2026-12-18": 2
+      "2026-12-22": 28,
+      "2026-12-21": 2
     }
   },
   "sourceCommit": "f3875670b864fe38a7eeccfdd362ddfa7169df09",
   "sourceDirty": false,
-  "snapshotSha256": "1d7ae252065cf8c7d21554548f50165bdba508d7d413fef61ce3732c7a684e3e",
-  "handoffSha256": "9dbd1502d8a55330c4e5520f61f41fd413e9fa13521ab9ae8923a7a76eff2f6d",
-  "reportSha256": "c47313550572c1a52d77d5f3f19b4edd075b5b4263ba49aa68d55bd86a8df692",
-  "workbenchSha256": "63b0a7b642dc813f78ed92beb1eeefa6e771c5de5896fd0d756fa59ac899c6f7",
+  "snapshotSha256": "4f6ebed3163fa25281392e7938312489a91279eeb62d3f47c4d7f73b6a1fd1bb",
+  "handoffSha256": "2ee79b62dc950513d35ccabd0651e226f45031ae9173c72eadb2cb5c91b9db46",
+  "reportSha256": "40b73b23ad8fd5aced882e9de13234b9e7ab658be67aaf2ee3225bb509cf2d3e",
+  "workbenchSha256": "949da2d9020c0c43b3a0303643851249ef602ea49c2a2af5e9f137a075f023f3",
   "validationStatus": "PASS",
   "validation": {
     "handoff": {
       "status": "PASS",
       "passed": 21,
       "total": 21,
-      "generatedAt": "2026-12-21T10:09:20.549Z"
+      "generatedAt": "2026-12-22T09:46:54.523Z"
     },
     "verify": {
       "status": "PASS",
       "passed": 26,
       "total": 26,
-      "generatedAt": "2026-12-21T10:09:20.660Z"
+      "generatedAt": "2026-12-22T09:46:54.582Z"
     }
   },
   "remoteBranch": "ai-runtime",
-  "remotePublishCommit": "f965319434998cc0c32bbb84b5cd9660a646dc6d",
-  "historyPath": "history/2026-12-21",
+  "remotePublishCommit": "a122d9f2b142b168707dedf6e825ce9c3515a69f",
+  "historyPath": "history/2026-12-22",
   "files": [
     {
       "name": "ai-handoff-latest.json",
-      "sha256": "9dbd1502d8a55330c4e5520f61f41fd413e9fa13521ab9ae8923a7a76eff2f6d"
+      "sha256": "2ee79b62dc950513d35ccabd0651e226f45031ae9173c72eadb2cb5c91b9db46"
     },
     {
       "name": "macro-daily-report.md",
-      "sha256": "c47313550572c1a52d77d5f3f19b4edd075b5b4263ba49aa68d55bd86a8df692"
+      "sha256": "40b73b23ad8fd5aced882e9de13234b9e7ab658be67aaf2ee3225bb509cf2d3e"
     },
     {
       "name": "macro-snapshot.json",
-      "sha256": "1d7ae252065cf8c7d21554548f50165bdba508d7d413fef61ce3732c7a684e3e"
+      "sha256": "4f6ebed3163fa25281392e7938312489a91279eeb62d3f47c4d7f73b6a1fd1bb"
     },
     {
       "name": "macro-workbench.html",
-      "sha256": "63b0a7b642dc813f78ed92beb1eeefa6e771c5de5896fd0d756fa59ac899c6f7"
+      "sha256": "949da2d9020c0c43b3a0303643851249ef602ea49c2a2af5e9f137a075f023f3"
     }
   ]
 }
